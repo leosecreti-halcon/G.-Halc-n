@@ -1,0 +1,209 @@
+<!-- Proyecto 2 -->
+<a href="Studio 11.11.html" class="project-btn">Ver Proyecto</a><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio 11:11 | G. Halcón</title>
+    <style>
+        /* ===== RESET Y VARIABLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        :root {
+            --verde-oscuro: #0a3d0a;
+            --verde-medio: #107c10;
+            --verde-claro: #1ec81e;
+            --blanco: #ffffff;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER DEL PROYECTO ===== */
+        .project-header {
+            background: radial-gradient(circle at 30% 50%, #1a8a1a 0%, #0b4a0b 70%, #052605 100%);
+            color: var(--blanco);
+            padding: 80px 10% 60px;
+            text-align: center;
+            border-bottom: 5px solid var(--verde-medio);
+        }
+
+        .project-header h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .project-header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            max-width: 600px;
+            margin: 0 auto;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ===== CONTENIDO DEL PROYECTO ===== */
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Imagen principal */
+        .project-hero-image {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            display: block;
+        }
+
+        /* Subtítulos */
+        .project-content h2 {
+            font-size: 2rem;
+            color: var(--verde-oscuro);
+            margin: 50px 0 20px;
+            border-bottom: 3px solid var(--verde-medio);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .project-content p {
+            font-size: 1.15rem;
+            margin-bottom: 25px;
+            color: #444;
+            text-align: justify;
+        }
+
+        /* Galería de imágenes (para más fotos) */
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .project-gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .project-gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* ===== BOTÓN PARA VOLVER ===== */
+        .back-btn-container {
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 80px;
+            border-top: 1px solid #ddd;
+            padding-top: 40px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: var(--verde-medio);
+            color: var(--blanco);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .back-btn:hover {
+            background: var(--verde-oscuro);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .project-header h1 { font-size: 2.5rem; }
+            .project-header { padding: 60px 5% 40px; }
+            .project-content { padding: 40px 15px; }
+            .project-gallery img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA DEL PROYECTO -->
+    <div class="project-header">
+        <h1>Studio 11:11</h1>
+        <p>Identidad de Marca y Contenido Visual</p>
+    </div>
+
+    <!-- CONTENIDO DEL PROYECTO -->
+    <div class="project-content">
+        
+        <!-- Imagen Principal (Tu portada) -->
+        <!-- Asegúrate de que el nombre coincida con tu archivo real -->
+        <img src="IMG/Studio_11.11.png" alt="Portada Studio 11:11" class="project-hero-image">
+
+        <!-- Introducción -->
+        <p>
+            El proyecto para Studio 11:11 consistió en la creación de una identidad visual completa para un estudio de uñas
+            creativo y sofisticado. El objetivo era reflejar su esencia: un espacio donde convergen la estética sofisticada, 
+            la numerología y el diseño creativo.
+        </p>
+
+        <h2>El Desafío</h2>
+        <p>
+            El estudio buscaba diferenciarse de otros estudios de uñas que hay en la ciudad. La premisa fue 
+            construir una marca que transmitiera Sofisticación, creatividad y confianza. Se trabajó con una paleta de 
+            colores tranquilos y que tengan que ver con el "espacio", tipografías limpias y un símbolo (el 11:11) que funciona como sello de identidad.
+        </p>
+
+        <!-- Galería de imágenes de detalle -->
+        <h2>La Solución</h2>
+        <p>
+            Se desarrolló un logotipo versátil, una guía de estilo completa (que incluye usos de color, tipografía y 
+            aplicaciones), y una serie de plantillas para redes sociales. El resultado es un sistema visual coherente 
+            que permite al estudio comunicarse de forma elegante y consistente.
+        </p>
+
+        <!-- Aquí puedes poner más fotos de tu proyecto -->
+        <div class="project-gallery">
+            <!-- Reemplaza estas rutas por tus fotos reales -->
+            <img src="IMG/Logo_11.11.png" alt="Detalles del Logo">
+            <img src="IMG/Historia_Instagram.png" alt="Historia de Instagram">
+            <img src="IMG/Fiche_Temático.png" alt="Afiches Temáticos">
+            <img src="IMG/Publicación_Instagram.png" alt="Publicaciones de Instagram"
+        </div>
+
+        
+        <h2>Resultados</h2>
+        <p>
+            La nueva identidad visual permitió al Studio 11:11 posicionarse como una marca premium en su nicho. 
+            La claridad y elegancia del sistema gráfico facilitaron la creación de contenido constante en redes, 
+            aumentando la interacción y el reconocimiento de la marca.
+        </p>
+
+        <!-- Botón Volver (con ancla para ir a la sección de trabajos) -->
+        <div class="back-btn-container">
+            <a href="index.html#trabajos" class="back-btn">← Volver al Portafolio</a>
+        </div>
+    </div>
+
+</body>
+</html>
